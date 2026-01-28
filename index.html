@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cài đặt Tool HUST</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+        }
+
+        h2 {
+            color: #b71c1c;
+            margin-top: 0;
+        }
+
+        /* Style cái nút kéo thả */
+        .bookmark-btn {
+            display: inline-block;
+            margin: 20px 0;
+            padding: 12px 25px;
+            background: #b71c1c;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            border: 2px dashed #ff8a80;
+            cursor: move;
+            /* Con trỏ hình kéo thả */
+            box-shadow: 0 4px 10px rgba(183, 28, 28, 0.3);
+        }
+
+        .bookmark-btn:hover {
+            background: #d32f2f;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #666;
+            text-align: left;
+            background: #fff5f5;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h2>🛠️ Tool Tra Cứu HUST</h2>
+        <p>Kéo nút dưới đây lên thanh dấu trang (Bookmark Bar) của trình duyệt.</p>
+
+        <a class="bookmark-btn" onclick="alert('Đừng bấm! Hãy KÉO nút này thả lên thanh Bookmark.'); return false;"
+            href="javascript:(function(){var s=document.createElement('script');s.src='https://tson295.github.io/NoelLine/hust.js?v='+Date.now();document.body.appendChild(s);})();">
+            📥 Kéo Nút Này Lên Bookmark
+        </a>
+
+        <div class="note">
+            <strong>Cách dùng:</strong><br>
+            1. Vào trang <a href="https://qldt.hust.edu.vn" target="_blank">qldt.hust.edu.vn</a> và đăng nhập.<br>
+            2. Bấm vào nút Bookmark vừa kéo.<br>
+            3. Nhập mã lớp để xem tên giảng viên & Email.
+        </div>
+    </div>
+
+</body>
+
+</html>
